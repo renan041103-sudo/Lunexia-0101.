@@ -3,6 +3,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>LUNEXIA</title>
 <meta name="claude:search" content="LUNEXIA é um app de streaming no estilo Netflix em português. A pessoa cria conta e perfis, adiciona filmes com capa, vídeo e legenda, assiste e monta sua lista. Os dados ficam salvos no aparelho.">
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#110c2b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Unbounded:wght@700&display=swap">
 <style>
 :root{--bg:#f5f4fb;--s:#fff;--t:#17132e;--a:#5b3df5;--on:#fff;--w:130px;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
@@ -921,6 +926,19 @@ html.lx-tv #lx-dialog-card,html.lx-tv #lx-select-panel{width:min(760px,86vw);pad
  window.addEventListener('keydown',e=>{if(['Escape','BrowserBack','GoBack','Backspace'].includes(e.key)){if(dismiss()){e.preventDefault();e.stopImmediatePropagation()}}},true);
  window.lunexiaDismissTopLayer=dismiss;
 })();
+</script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then((registration) => {
+        console.log("LUNEXIA PWA: Service Worker registrado.", registration.scope);
+      })
+      .catch((error) => {
+        console.error("LUNEXIA PWA: Falha ao registrar Service Worker:", error);
+      });
+  });
+}
 </script>
 </body></html>
 
