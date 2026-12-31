@@ -12,7 +12,7 @@
   "theme_color": "#110c2b",
   "icons": [
     {
-      "src": "./icons/lunexia.svg",
+      "src": "./icons/icons/lunexia.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"

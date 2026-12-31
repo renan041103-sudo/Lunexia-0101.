@@ -1,10 +1,10 @@
-const CACHE_NAME = "lunexia-v1";
+const CACHE_NAME = "lunexia-v2";
 
 const FILES_TO_CACHE = [
   "./",
   "./index.html",
   "./manifest.json",
-  "./icons/lunexia.svg"
+  "./icons/icons/lunexia.svg"
 ];
 
 self.addEventListener("install", (event) => {
